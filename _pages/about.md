@@ -18,7 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 # About
 
-I am a postdoctoral researcher in Prof. Metin Sitti’s group at Koç University. My research focuses on: 1) Untethered mobile milli/microrobots; 2) Embodied power design; and 3) Micro/Nano Fabrication + AI techniques.
+I am a postdoctoral researcher in Prof. Metin Sitti’s group at Koç University. My research focuses on: 1) Untethered mobile milli/microrobots; 2) Embodied power design; and 3) Micro/Nano Fabrication of soft materials.
 
 So far, I have published 21 papers, of which 10 are first/co-first-author publications in top-tier journals such as Adv. Mater., Nano lett. etc., with total <a href='https://scholar.google.com/citations?user=S8aNlhEAAAAJ&hl=en&oi=ao'>google scholar citations <strong><span id='total_cit'>900+</span></strong></a>. 
 
