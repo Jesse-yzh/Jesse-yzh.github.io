@@ -18,9 +18,9 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 # About
 
-I am a postdoctoral researcher in Prof. Metin Sitti’s group at Koç University. My research focuses on: 1) Untethered mobile milli/microrobots; 2) Embodied power design; and 3) Micro/Nano Fabrication of soft materials.
+I am a postdoctoral researcher in Prof. Metin Sitti’s group at Koç University. My research focuses on: 1) Untethered mobile milli/microrobots; 2) Embodied power design; and 3) Nano/Micro-fabrication of soft materials.
 
-So far, I have published 21 papers, of which 10 are first/co-first-author publications in top-tier journals such as Adv. Mater., Nano lett. etc., with total <a href='https://scholar.google.com/citations?user=S8aNlhEAAAAJ&hl=en&oi=ao'>google scholar citations <strong><span id='total_cit'>900+</span></strong></a>. 
+During my PhD, I spent my time trying to picture the world inside hydrogels. Through experiments and computational chemistry, I found ways to piece together a microscopic picture of hydrogels and borrowed the language of mathematics to explain how molecular interactions shape their macroscopic behaviour. Along the way, I developed various hydrogel-based devices for much larger systems, ranging from batteries and photovoltaics to water treatment. Some of these adventures have found their way into scientific publications, with nearly <strong><span id='total_cit'>1000</span></strong></a> citations in <a href='https://scholar.google.com/citations?user=S8aNlhEAAAAJ&hl=en&oi=ao'>google scholar. 
 
 My work combined both experimental manufacturing and theoretical computation, I have gained extensive experience in fabrication of hydrogel-based devices and developed a solid foundation in polymer science and computational chemistry. In particular, I am proficient in conducting molecular dynamics (MD) simulations (LAMMPS, Python) and density functional theory (DFT) calculations (VASP, Gaussian) for polymer solution systems.
 
